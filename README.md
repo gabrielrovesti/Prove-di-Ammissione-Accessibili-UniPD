@@ -1,243 +1,105 @@
-# University Accessibility Toolkit 🎓
+# Prove di ammissione accessibili
 
-> Toolkit completo per l'accessibilità delle prove di ammissione universitarie - Conforme WCAG 2.1 AA e European Accessibility Act 2025
+Materiali per scrivere quesiti di ammissione all'università leggibili anche da chi usa uno screen reader, ha una disabilità visiva o un disturbo specifico dell'apprendimento (DSA).
 
-[![WCAG 2.1 AA](https://img.shields.io/badge/WCAG-2.1%20AA-green.svg)](https://www.w3.org/WAI/WCAG21/quickref/)
-[![EAA 2025 Ready](https://img.shields.io/badge/EAA-2025%20Ready-blue.svg)](https://eur-lex.europa.eu/eli/dir/2019/882/oj)
+La raccolta nasce dalla formazione rivolta alle commissioni delle prove di accesso dell'Università di Padova, tenuta a giugno e luglio 2025. Contiene le slide degli incontri, le linee guida di Ateneo, esempi di quesiti e modelli di documento.
 
-## 🚀 Quick Start
+Questa non è una pubblicazione ufficiale dell'Ateneo. Specifiche e modelli si riferiscono all'anno accademico 2025/2026: per scadenze e procedure in vigore fanno fede le comunicazioni dell'Università.
 
-1. **Studia gli esempi** - Confronta 20 casi di contenuto accessibile vs inaccessibile
-2. **Usa i template UNIPD** - File ufficiali 2025 pronti per le prove di ammissione
-3. **Testa con gli strumenti** - Setup NVDA e browser extensions per validazione
+## Da dove iniziare
 
-## 📁 Contenuti Repository
+- **Per scrivere una prova:** leggi le [linee guida](linee-guida/linee-guida-prove-ammissione.pdf), poi cerca tra gli [esempi](#esempi) il tipo di quesito che ti serve.
+- **Per una panoramica completa:** sfoglia la [presentazione del 2025](formazione/presentazione-2025.pdf).
+- **Per scrivere formule in LaTeX:** vai agli [esempi LaTeX](#esempi-latex).
+- **Per controllare un documento:** segui la [verifica rapida](#verifica-rapida).
 
-### 📊 Presentazione e Materiali Base (Root)
-- **`1a. Link video formazione Gabriel Rovesti.docx`** - Collegamenti video formativi aggiornati
-- **`2. Presentazione_Gabriel_Rovesti.pdf`** - Manuale operativo completo (PDF, 52 slide)
-  - Test accessibilità immediati
-  - Disabilità visive e DSA: caratteristiche e soluzioni
-  - Tecnologie assistive (NVDA, JAWS, lettori DSA)
-  - Linee guida pratiche: leggibilità, struttura, tabelle, colori
-  - Gestione immagini e testo alternativo
-  - Formule matematiche e notazioni chimiche accessibili
-  - Raccomandazioni specifiche per discipline universitarie
-  - Configurazioni Moodle per didattica inclusiva
-- **`2. Presentazione_Gabriel_Rovesti.pptx`** - Manuale operativo completo (PowerPoint)
-- **`4. Linee guida prove di ammissione accessibili.pdf`** - Documento ufficiale UNIPD
-  - Compliance Legge Stanca e WCAG 2.0/2.1
-  - Guidelines complete per prove accessibili
-  - Esempi pratici e standard di riferimento
-  - Procedure operative dettagliate
+## Indicazioni principali
 
-### 🔗 Riferimenti Web e Consulenze
-**Cartella: `0. Riferimenti pagine web consulenze/`**
-- **`Formazione e consulenza per costruire contesti inclusivi - UniPD Link.pdf`** - Pagina ufficiale UNIPD servizi
-- **`Riferimenti.png`** - Screenshot riferimenti web accessibilità
+- Usa un carattere senza grazie (Arial, Verdana), interlinea di almeno 1,5 e testo allineato a sinistra.
+- Usa almeno 18 punti nella versione ad alta leggibilità. I modelli della prova standard prevedono invece 12 punti per il testo e 10 per le risposte.
+- Usa gli stili di intestazione e gli elenchi del programma, non la formattazione manuale.
+- Non affidare un'informazione al solo colore.
+- Evita le tabelle quando basta un elenco. Se servono, tienile semplici e aggiungi una descrizione.
+- Descrivi in modo breve e univoco le immagini necessarie a rispondere, senza suggerire la risposta. Segna le altre come decorative.
+- Accompagna formule e reazioni chimiche con una descrizione a parole.
+- Indica gli spazi da completare con (...), non con lunghe sequenze di trattini o punti.
+- Scrivi per esteso sigle e acronimi almeno la prima volta.
 
-### 🔍 Esempi Pratici (22 Casi Reali)
-**Cartella: `3. Esempi di item accessibili versus inaccessibili/`**
+Altri casi pratici sono nelle [domande frequenti](domande-frequenti.md).
 
-#### Esempi Formattazione e Struttura:
-- **`01_esempio_testo_non_corretto.pdf`** - Formattazione problematica
-- **`02_esempio_testo_corretto.pdf`** - Formattazione accessibile
-- **`03_esempio_paragrafi_corretto.pdf`** - Struttura paragrafi ottimale
-- **`04_esempio_intestazioni_corretto.pdf`** - Gerarchia heading corretta
+## Esempi
 
-#### Esempi Colore e Contrasto:
-- **`05_esempio_colore_non_corretto.pdf`** - Problemi contrasto colori
-- **`05_esempio_conto_economico.pdf`** - Tabelle economiche accessibili
-- **`06_esempio_colore_corretto.pdf`** - Uso colore conforme WCAG
+| File | Contenuto |
+| --- | --- |
+| [01](esempi/01-testo-non-corretto.pdf) | Testo con formattazione poco leggibile, da evitare |
+| [02](esempi/02-testo-corretto.pdf) | Lo stesso testo con formattazione leggibile |
+| [03](esempi/03-paragrafi-corretto.pdf) | Lo stesso testo diviso in paragrafi |
+| [04](esempi/04-intestazioni-corretto.pdf) | Testo organizzato con intestazioni |
+| [05](esempi/05-colore-non-corretto.pdf) | Quesito che dipende dal solo colore, da evitare |
+| [06](esempi/06-colore-corretto.pdf) | Lo stesso quesito con i termini indicati anche nel testo |
+| [07](esempi/07-conto-economico.pdf) | Conto economico presentato come elenco |
+| [08](esempi/08-brano-con-tabella.pdf) | Brano da completare con rimando a una tabella, da evitare |
+| [09](esempi/09-sequenza-da-decifrare.pdf) | Sequenza alfanumerica da decifrare, difficile con uno screen reader |
+| [10](esempi/10-figura-numero-mancante.pdf) | Figura con una successione di numeri e descrizione |
+| [11](esempi/11-grafico-retta.pdf) | Grafico di una retta con descrizione |
+| [12](esempi/12-grafico-parabola.pdf) | Grafico di una parabola con descrizione |
+| [13](esempi/13-molecola.pdf) | Struttura di una molecola con descrizione |
+| [14](esempi/14-bifore-trifore.pdf) | Fotografia di architettura senza descrizione nel testo |
+| [15](esempi/15-numeri-e-lettere.pdf) | Numeri con segno, lettere e simboli di confronto |
+| [16](esempi/16-formula-immagine.pdf) | Formula inserita come immagine, con descrizione |
+| [17](esempi/17-reazione-chimica.pdf) | Reazione chimica con descrizione |
+| [18](esempi/18-codice-indentazione.pdf) | Codice la cui struttura dipende dall'indentazione |
+| [19](esempi/19-formula-latex.pdf) | Espressione matematica con il relativo codice LaTeX |
 
-#### Esempi Contenuti Complessi:
-- **`07_esempio_brano_con_tabella.pdf`** - Problematiche tabelle complesse
-- **`08_esempio_decifrare.pdf`** - Sequenze e completamenti
-- **`09_esempio_figura_numero_mancante.pdf`** - Immagini senza alt-text
+La [raccolta di confronti](esempi/raccolta-confronti.pdf) affianca versioni inaccessibili e accessibili di quesiti di varie discipline.
 
-#### Esempi Discipline STEM:
-- **`10_esempio_retta.pdf`** - Grafici matematici lineari
-- **`11_esempio_parabola.pdf`** - Grafici matematici parabolici
-- **`12_esempio_molecola.pdf`** - Notazioni chimiche
-- **`15_esempio_mat1.pdf`** - Matematica inaccessibile
-- **`16_esempio_reazione_chimica.pdf`** - Formule chimiche
-- **`18_esempio_mat_latex.pdf`** - Matematica accessibile con LaTeX
+### Esempi LaTeX
 
-#### Esempi Discipline Umanistiche:
-- **`13_esempio_bifore-trifore.pdf`** - Contenuti architettura/arte
-- **`14_esempio_numeri_lettere.pdf`** - Sequenze alfanumeriche problematiche
+Ogni esempio comprende il sorgente e il PDF.
 
-#### Esempi Informatica:
-- **`17_ESEMPIO_indentazione.pdf`** - Codice e indentazione
+| Esempio | Contenuto |
+| --- | --- |
+| Formula singola: [sorgente](esempi/latex/formula-accsupp.tex), [PDF](esempi/latex/formula-accsupp.pdf) | Testo alternativo scritto a mano con [accsupp](https://ctan.org/pkg/accsupp) |
+| Più formule: [sorgente](esempi/latex/formule-axessibility.tex), [PDF](esempi/latex/formule-axessibility.pdf) | Testo alternativo generato da [axessibility](https://ctan.org/pkg/axessibility) o scritto a mano |
+| Prova completa: [sorgente](esempi/latex/prova-completa.tex), [PDF](esempi/latex/prova-completa.pdf) | Cinque quesiti in 18 punti, con formule lette in italiano |
+| Quiz con tag: [sorgente](esempi/latex/quiz-pdf-ua.tex), [PDF](esempi/latex/quiz-pdf-ua.pdf) | Gli stessi quesiti con i tag generati da LaTeX. Richiede una distribuzione recente |
 
-#### Contenuti Avanzati e Template:
-- **`19_esempio_scansione_accessibile.pdf`** - Workflow OCR strutturato
-- **`20_LaTeX_accessible_template.tex`** - Template LaTeX con pacchetti accessibilità
-- **`Esempi Materiale Accessibile vs Inaccessibile - Collezione per Demo.pdf`** - Guida completa
+La lettura delle formule cambia secondo il lettore PDF e lo screen reader: prova sempre il file finale.
 
-### 📝 Template Ufficiali UNIPD 2025
-**Cartella: `5. Istruzioni e template prove di accesso/`**
+## Modelli
 
-#### Documentazione Ufficiale:
-- **`Specifiche predisposizione prove di accesso 2025.docx`** - Specifiche complete UNIPD (Word)
-- **`Specifiche predisposizione prove di accesso 2025.pdf`** - Specifiche complete UNIPD (PDF)
-  - **Scadenza: 14 luglio 2025 ore 14:00**
-  - Procedure consegna e validazione
-  - Link formazione dott. Bernareggi
-  - Contatti: prove.accesso@unipd.it
+- Griglie per le domande con [3](modelli/3alternative.docx), [4](modelli/4alternative.docx) o [5](modelli/5alternative.docx) alternative di risposta
+- [Foglio di istruzioni per i candidati](modelli/istruzioni.docx)
+- [Esempio di griglia compilata](modelli/domande_esempio.docx)
+- Specifiche di consegna 2025/2026, in [Word](modelli/specifiche-prove-accesso-2025.docx) e [PDF](modelli/specifiche-prove-accesso-2025.pdf)
 
-#### Template Pronti:
-**Sottocartella: `Template documenti prove/`**
-- **`02.3alternative.docx`** - Template 3 opzioni di risposta
-- **`02.4alternative.docx`** - Template 4 opzioni di risposta  
-- **`02.5alternative.docx`** - Template 5 opzioni di risposta
-- **`03 istruzioni.docx`** - Template istruzioni candidati
-- **`04 domande_esempio.docx`** - Esempi compilati
+## Formazione
 
-### 🛠️ Strumenti Software
-**Cartella: `6. Strumenti ed estensioni accessibili/`**
-- **`Software ed Estensioni per Accessibilità.pdf`** - Guida completa setup Windows
-  - NVDA screen reader configuration
-  - Browser extensions (WAVE, Color Oracle, NoCoffee)
-  - Contrast checkers e validation tools
-  - Emergency protocols e backup strategies
-- **`Presentazione Accessibile .pptx`** - Template PowerPoint accessibile pronto all'uso
+- Presentazione 2025 di Gabriel Rovesti, in [PDF](formazione/presentazione-2025.pdf) e [PowerPoint](formazione/presentazione-2025.pptx)
+- [Link alla registrazione dell'incontro del 26 giugno 2025](formazione/registrazione-2025-06-26.docx)
+- Edizioni precedenti: Cristian Bernareggi ([PDF](formazione/archivio/presentazione-bernareggi.pdf)) e Alessandro Albano ([PDF](formazione/archivio/presentazione-albano.pdf), [PowerPoint](formazione/archivio/presentazione-albano.pptx))
 
-### 📚 Archivio Formazione Precedente
-**Cartella: `7. Archivio formazione precedente/`**
-- **`1.a. Link video presentazione consulente Alessandro Albano.docx`** - Collegamenti video originali
-- **`1.b Presentazione_nel_video_Alessandro Albano.pdf`** - Materiale base consulente (PDF)
-- **`1.b. Presentazione_nel_video_Alessandro Albano.pptx`** - Materiale base consulente (PowerPoint)
-- **`20220627_Commenti video prove accessibili.docx`** - Commenti storici formazione
-- **`Presentazione_dott. Bernareggi.pdf`** - Presentazione formazione Bernareggi
+## Strumenti
 
-## 🎯 Caratteristiche Uniche
+- [Guida a software ed estensioni](strumenti/software-accessibilita.pdf): screen reader, controllo del contrasto, simulatori e strumenti per la matematica
+- [Modello di presentazione accessibile](strumenti/presentazione-accessibile.pptx) per PowerPoint
 
-### ✅ Compliance Normativa Completa
-- **WCAG 2.1 Livello AA** - 22 esempi pratici conformi
-- **European Accessibility Act 2025** - Ready per giugno 2025
-- **Template UNIPD ufficiali** - Validati dall'ateneo
-- **Formazione certificata** - Basata su dott. Bernareggi expertise
+### Verifica rapida
 
-### 📚 Copertura Disciplinare Completa
-- **Matematica** - Formule LaTeX accessibili vs immagini
-- **Chimica** - Molecole e reazioni con descrizioni testuali
-- **Fisica** - Grafici e diagrammi descritti verbalmente
-- **Informatica** - Codice senza dipendenza indentazione
-- **Architettura/Arte** - Elementi visivi con alt-text efficace
-- **Economia** - Tabelle finanziarie accessibili
+1. Ascolta il documento con uno screen reader, per esempio [NVDA](https://www.nvaccess.org/download/), che è gratuito. Ogni quesito deve essere comprensibile senza guardare lo schermo.
+2. Controlla che intestazioni, elenchi e tabelle siano riconosciuti come tali.
+3. Misura il contrasto con il [Contrast Checker di WebAIM](https://webaim.org/resources/contrastchecker/): per il testo normale serve almeno 4,5:1.
+4. Guarda il documento in scala di grigi e verifica che non si perdano informazioni.
+5. Ingrandisci al 200% e controlla che resti leggibile.
 
-### 🔧 Workflow Operativo
-- **30-second rule** - Metrica verifica rapida
-- **Before/after examples** - 22 confronti diretti
-- **Template system** - 3/4/5 alternative pre-configurate
-- **Testing protocol** - NVDA + validation tools
-- **Manuale operativo** - 52 slide con esempi pratici per ogni disciplina
+I controlli automatici di Word e Acrobat aiutano, ma non sostituiscono l'ascolto.
 
-## 🏛️ Utilizzo per Tipologia Utente
+## Crediti
 
-### 👨‍🏫 Docenti e Responsabili Prove
-```
-1. Consulta: Linee guida UNIPD + Esempi disciplina specifica
-2. Usa: Template .docx dalla sottocartella Template documenti prove
-3. Testa: Con NVDA seguendo workflow strumenti
-4. Consegna: Entro 14 luglio 2025 a prove.accesso@unipd.it
-```
+La presentazione del 2025 è di Gabriel Rovesti e adatta il lavoro di Cristian Bernareggi e Alessandro Albano. Linee guida, specifiche e modelli per le prove sono dell'Università di Padova.
 
-### 🛠️ Staff Tecnico
-```
-1. Setup: Strumenti Windows da cartella 6
-2. Valida: Con checklist esempi cartella 3
-3. Correggi: Applicando pattern accessibili documentati
-```
+I testi su Leopardi (esempi 01-04) provengono da Wikipedia, con licenza [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
 
-### 🏛️ Dirigenza e Amministratori
-```
-1. Compliance: Documenti ufficiali UNIPD pronti
-2. Timeline: Scadenza 14 luglio 2025 mappata
-3. Supporto: Contatti e procedure definite
-```
+## Contatti
 
-## ⚡ Metrica dei 30 Secondi
-
-**Regola operativa**: Se NVDA impiega >30 secondi per far comprendere una domanda, applicare gli esempi di questo toolkit.
-
-### Test Workflow:
-1. Apri file con NVDA
-2. Naviga domanda con tasti H/T/G
-3. Cronometra comprensione
-4. Se >30 sec → usa esempio corrispondente dalla cartella 3
-
-## 📊 Impatto e Copertura
-
-### 📈 Statistiche Repository
-- **22 esempi pratici** - Copertura disciplinare completa
-- **5 template ufficiali** - Tutti i format UNIPD 2025
-- **1 workflow completo** - Setup→Test→Deploy
-- **100% compliance** - WCAG 2.1 AA + EAA 2025
-
-### 🎯 Applicabilità
-- **Prove TOLC** - Template compatibili
-- **Medicina/Professioni Sanitarie** - Esempi specifici inclusi
-- **Architettura** - Contenuti visivi accessibili
-- **Ingegneria** - Matematica e codice accessibili
-- **Economia** - Tabelle finanziarie accessibili
-
-## 🤝 Credits e Partnership
-
-### 🎓 Sviluppo Accademico
-- **Gabriel Rovesti** - Università di Padova, adaptation e modernizzazione
-- **Alessandro Albano** - Consulente accessibilità, materiale base e expertise
-- **Dott. Bernareggi** - Formazione certificata accessibilità (link in template)
-
-### 🏛️ Partnership Istituzionali
-- **Università di Padova** - Template ufficiali e procedure
-- **Lab S.Polin Università di Torino** - Ricerca e sviluppo
-- **Ufficio Carriere Studenti UNIPD** - Implementation e supporto
-
-### 🔗 Collegamenti Ufficiali
-- **Google Drive UNIPD**: [Cartella Accessibilità](https://drive.google.com/drive/folders/1SpY_nNxt8IRtiOUbWG7H2NyX0BomC8R9)
-- **Formazione Bernareggi**: [Presentazione Google](https://docs.google.com/presentation/d/1GLRRKzS75QSAK8ZTpJ8HG6DKCxlI-hrT/edit?usp=sharing)
-- **Contatto prove**: prove.accesso@unipd.it
-- **Supporto accessibilità**: vigilanza.proveammissioni@unipd.it
-
-## 📞 Supporto e Implementazione
-
-### 🆘 Supporto Tecnico
-- **Issues GitHub** - Per problemi tecnici e miglioramenti
-- **Email istituzionale** - gabriel.rovesti@studenti.unipd.it
-- **Processo UNIPD** - prove.accesso@unipd.it per questioni ufficiali
-
-### 📅 Timeline Critica 2025
-- **14 luglio 2025 ore 14:00** - Deadline consegna template UNIPD
-- **28 giugno 2025** - European Accessibility Act in vigore
-- **Settembre 2025** - Prove di ammissione con template accessibili
-
-### 🎯 Consulenze Specialistiche
-Disponibili per:
-- Workshop implementazione per atenei
-- Audit accessibilità prove esistenti  
-- Customizzazione template discipline specifiche
-- Training team docenti/staff tecnico
-
-## 📄 Licenza
-
-**MIT License** - Uso libero per istituzioni educative con attribuzione appropriata.
-
-### 🎓 Note Utilizzo Accademico
-- Materiali basati su expertise Alessandro Albano e formazione Bernareggi
-- Template UNIPD utilizzabili con attribution
-- Esempi modificabili per discipline specifiche
-- Workflow replicabile in altri atenei
-
----
-
-<div align="center">
-
-**🎓 Rendere l'educazione universitaria accessibile a tutti**
-
-*Sviluppato con ❤️ per l'inclusione accademica*
-
-**📊 22 Esempi • 📝 5 Template • 🛠️ 1 Workflow Completo**
-
-</div>
+Per errori o proposte, apri una [segnalazione su GitHub](https://github.com/gabrielrovesti/Prove-di-Ammissione-Accessibili-UniPD/issues). Per informazioni sui servizi dell'Ateneo, consulta la pagina [Formazione e consulenza per costruire contesti inclusivi](https://www.unipd.it/formazione-consulenza-contesti-inclusivi).

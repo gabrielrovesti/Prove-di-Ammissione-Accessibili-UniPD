@@ -19,8 +19,16 @@
     {\fontsize{18}{27}\selectfont\bfseries}
     {}{0em}{}
 
+\usepackage[
+    pdftitle={Prova di esempio con formule accessibili},
+    pdflang={it-IT},
+    hidelinks
+]{hyperref}
+
+% method=pdfstringdef (richiede hyperref) codifica correttamente le lettere
+% accentate nel testo alternativo.
 \newcommand{\sqrtIT}[1]{%
-  \BeginAccSupp{method=escape,ActualText={radice quadrata di #1}}%
+  \BeginAccSupp{method=pdfstringdef,ActualText={radice quadrata di #1}}%
   \sqrt{#1}%
   \EndAccSupp{}%
 }
@@ -28,13 +36,15 @@
 % Macro per inline math con testo alternativo esplicito.
 % ActualText={...} con graffe evita che le virgole vengano
 % interpretate dal parser keyval di accsupp.
+% \leavevmode evita che l'etichetta di un \item, ad esempio "b)", finisca
+% dentro il testo alternativo e non venga letta.
 \newcommand{\inlineformula}[2]{%
-  \BeginAccSupp{method=escape,ActualText={#1}}%
+  \leavevmode
+  \BeginAccSupp{method=pdfstringdef,ActualText={#1}}%
   $#2$%
   \EndAccSupp{}%
 }
 
-\AtBeginDocument{\pdfcatalog{/Lang (it-IT)}}
 \pagestyle{empty}
 
 \begin{document}

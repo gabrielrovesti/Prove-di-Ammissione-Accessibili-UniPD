@@ -1,19 +1,30 @@
-% COMPILARE CON: pdflatex
-% Il default di axessibility in TL2023+ usa l'opzione 'tagpdf' che richiede
-% LuaLaTeX + fontspec. L'opzione 'accsupp' è pdflatex-compatibile e produce
-% ActualText nel PDF via BeginAccSupp — equivalente per gli screen reader.
+% Compilare con pdflatex.
+% L'opzione 'accsupp' di axessibility è compatibile con pdflatex e inserisce
+% nel PDF il codice LaTeX delle formule come testo alternativo (ActualText).
 
 \documentclass[a4paper,12pt]{article}
 
-\usepackage[accsupp]{axessibility}   % <-- opzione fondamentale per pdflatex
+\usepackage[accsupp]{axessibility}
 \usepackage[italian]{babel}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath}
 \usepackage[pdftitle={Esempio accessibile},
-            pdfauthor={Gabriel},
+            pdfauthor={Gabriel Rovesti},
             pdflang={it-IT},
             hidelinks]{hyperref}
+
+% \formulaconalt{testo letto dallo screen reader}{formula}
+% La formula usa $...$, che axessibility non modifica: il testo alternativo
+% resta quindi quello scritto a mano.
+\newcommand{\formulaconalt}[2]{%
+  \begin{center}
+    \leavevmode
+    \BeginAccSupp{method=pdfstringdef,ActualText={#1}}%
+    $\displaystyle #2$%
+    \EndAccSupp{}%
+  \end{center}
+}
 
 \begin{document}
 
@@ -33,16 +44,13 @@ dove:
     \item $\Delta t$ è l'intervallo di tempo (s).
 \end{itemize}
 
-%---------------------------------------------------------------
-% Override del testo alternativo: la sintassi è
-%   \begin{equation}[testo letto dallo screen reader]
-% Utile quando la lettura auto-generata è ambigua.
-%---------------------------------------------------------------
+% Testo alternativo scritto a mano, utile quando la lettura del codice LaTeX
+% sarebbe ambigua o faticosa.
 \section*{Media aritmetica con testo alternativo esplicito}
 
-\begin{equation}[media aritmetica uguale sommatoria da i uguale 1 a n di x sub i, diviso n]
-    \bar{x} = \frac{\displaystyle\sum_{i=1}^{n} x_i}{n}
-\end{equation}
+\formulaconalt
+    {x medio uguale sommatoria per i da 1 a n di x con i, diviso n}
+    {\bar{x} = \frac{\displaystyle\sum_{i=1}^{n} x_i}{n}}
 
 Proprietà principali:
 
@@ -53,4 +61,4 @@ Proprietà principali:
     \item Minimizza la somma dei quadrati degli scarti.
 \end{itemize}
 
-\end{document}s
+\end{document}
